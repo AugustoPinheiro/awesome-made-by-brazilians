@@ -1049,6 +1049,11 @@ Alan de Freitas](https://github.com/alandefreitas)
   ![Stars](https://img.shields.io/github/stars/expressots/expressots?style=flat-square)
   [![license](https://img.shields.io/github/license/expressots/expressots.svg)](https://github.com/expressots/expressots/blob/main/LICENSE.md)
 
+- **[hasos-whitelabel](https://github.com/AugustoPinheiro/hasos-whitelabel)** by [AugustoPinheiro](https://github.com/AugustoPinheiro)  
+  Open-source SaaS starter to sell WhatsApp voice calls under your own brand: Next.js, AbacatePay subscriptions and the Hasos calling API  
+  ![Stars](https://img.shields.io/github/stars/AugustoPinheiro/hasos-whitelabel.svg?style=flat-square)
+ [![license](https://img.shields.io/github/license/AugustoPinheiro/hasos-whitelabel.svg)](/LICENSE)
+
 - **[Shark UI](https://github.com/sharkui-inc/shark-ui)** by [vinihvc](https://github.com/vinihvc)  
   Beautifully designed shadcn-style components built on Ark UI  
   ![Stars](https://img.shields.io/github/stars/sharkui-inc/shark-ui?style=flat-square)  
